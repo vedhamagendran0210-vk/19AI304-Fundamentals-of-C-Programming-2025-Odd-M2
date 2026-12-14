@@ -15,7 +15,7 @@
   
   The program should display the average marks up to two decimal places and the corresponding grade. 
   
-# Date : 
+# Date : 02/02/26
 # Aim:
  To build a C program that receives inputs for a student’s marks in three subjects, calculates the average, and determines the grade using nested if-else statements with safe floating-point comparisons.
 # Algorithm:
@@ -56,7 +56,27 @@
 ### Step 11:
   Stop
 # Program:
+```
+#include<stdio.h>
+int main(){
+    float math,science,english,average;
+    printf("Enter marks for Math, Science and English: ");
+    scanf("%f %f %f",&math,&science,&english);
+    average=(math+science+english)/3.0f;
+    if(average>=90.0f)
+        printf("Grade A\n");
+    else if(average>=75.0f)
+        printf("Grade B\n");
+    else if(average>=50.0f)
+        printf("Grade C\n");
+    else
+        printf("Grade F\n");
+    return 0;
+}
+```
 # Output:
+<img width="650" height="261" alt="515634086-3fdbdf46-0d00-4021-9d3a-3efab70055bb" src="https://github.com/user-attachments/assets/41647418-eb8d-4c18-80c2-f4e234c69e3a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +108,19 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+```
+#include<stdio.h>
+int main(){
+    int number=15,i;
+    for(i=1;i<=10;i++){
+        printf("%d x %d = %d\n",number,i,number*i);
+    }
+    return 0;
+}
+```
 # Output:
+<img width="661" height="491" alt="515634799-9b173ec9-85d3-476e-acd4-27986e763eca" src="https://github.com/user-attachments/assets/e451b7c0-8819-46ee-80c9-6edda5831264" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +163,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+```
+#include<stdio.h>
+int main(){
+    int n, i = 2, f = 0;
+    scanf("%d", &n);
+    while(i <= n - 1){
+        if(n % i == 0){
+            f = 1;
+            break;
+        }
+        i++;
+    }
+    if(f == 0 && n > 1)
+        printf("%d is a prime number.\n", n);
+    else
+        printf("%d is not a prime number.\n", n);
+    return 0;
+}
+```
+
 # Output:
+<img width="520" height="267" alt="516082389-3aeb69bf-653c-4f3e-a32f-dc79d048c0b2" src="https://github.com/user-attachments/assets/407fc3f3-9cad-43de-b1f4-c7cb40f1ec33" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,8 +233,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include<stdio.h>
+
+int main(){
+    int n, i, j, k;
+    scanf("%d", &n);
+    
+    for(i = 1; i <= n; i++){
+        for(j = i; j <= n; j++){
+            if(i == 1 || j == i)
+                printf("%d", j);
+            else
+                printf(" ");
+        }
+        k = j - 2;
+        for(j = 1; j <= i - 1; j++){
+            if(i == n || j == i - 1)
+                printf("%d", k);
+            else
+                printf(" ");
+            k--;
+        }
+        printf("\n");
+    }
+    
+    return 0;
+}
+```
 # Output:
-# Result: 
+<img width="685" height="432" alt="516082868-0a4392de-c935-4b60-ad91-e3b2086bd412" src="https://github.com/user-attachments/assets/c0ea6b62-9291-4224-85e0-13c3b2e9b96a" />
+
+# Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
   
@@ -232,6 +316,26 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
-# Result:
-  Thus, the program was implemented and executed successfully, and the required output was obtained.
+## program:
+```
+#include<stdio.h>
 
+int main(){
+    int i, j;
+    printf("0\n");
+    for(i = 7; i >= 1; i--){
+        for(j = i; j <= 7; j++)
+            printf("%d ", j);
+        printf("0 ");
+        for(j = 7; j >= i; j--)
+            printf("%d ", j);
+        printf("\n");
+    }
+    return 0;
+}
+```
+# Output:
+<img width="509" height="386" alt="516083214-350008ba-9051-40d5-b613-01de603798dd" src="https://github.com/user-attachments/assets/28bbb78b-cfd4-4280-9e5a-9bb43028a504" />
+
+# Result:
+Thus, the program was implemented and executed successfully, and the required output was obtained.
